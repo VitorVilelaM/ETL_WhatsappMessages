@@ -23,13 +23,45 @@ Ramon
 Vitinho
 Fabio
 Gera
-03/02/2026 20:19 - Vitor Vilela: RESULTADO
-05/01/2025
-TIME VERMELHO
+03/02/2026 23:25 - Vitor Vilela: RESULTADO
+05/01/2026
+TIME AZUL
 Nunes - 1
 Ramon  - 1
 Vitinho - 1
 
-TIME AZUL
+TIME VERMELHO
 Eduardo - 1
-Carlinhos - 1
+03/02/2026 23:28 - Vitor Vilela: ESCALAÇÃO
+08/01/2026
+TIME VERMELHO
+Toninho
+Carlos
+Fa
+Eduardo
+Dioka
+Vitinho
+Pedro
+Gera
+
+TIME AZUL
+Willian
+Marcus V.
+Murilo
+Mauricio
+Gustavo
+Lucão
+Fabio
+Luquinha
+Calvino
+Ramon
+03/02/2026 23:30 - Vitor Vilela: RESULTADO
+08/01/2026
+TIME VERMELHO
+Gera - 3
+Eduardo - 2
+
+TIME AZUL
+Mauricio - 1
+Calvino - 1
+Ramon - 1
