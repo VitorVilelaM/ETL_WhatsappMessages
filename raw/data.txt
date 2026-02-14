@@ -21,7 +21,7 @@ Valtair
 Miltinho
 Ramon
 Vitinho
-Fábio
+Fabio
 Gera
 03/02/2026 23:25 - Vitor Vilela: RESULTADO
 05/01/2026
@@ -32,7 +32,7 @@ Vitinho - 1
 
 TIME VERMELHO
 Eduardo - 1
-CONTRA - 1
+CONTRA - 1 <Mensagem editada>
 03/02/2026 23:28 - Vitor Vilela: ESCALAÇÃO
 08/01/2026
 TIME VERMELHO
@@ -53,7 +53,7 @@ Mauricio
 Gustavo
 Lucão
 Fabio
-Luquinhas
+Luquinha
 Calvino
 Ramon
 03/02/2026 23:30 - Vitor Vilela: RESULTADO
@@ -66,7 +66,7 @@ CONTRA - 1
 TIME AZUL
 Mauricio - 1
 Calvino - 1
-Ramon - 1
+Ramon - 1 <Mensagem editada>
 10/02/2026 19:50 - Vitor Vilela: ESCALAÇÃO
 12/01/2026
 TIME AZUL
@@ -135,13 +135,12 @@ Leandro
 Toninho
 Heberty
 Murilo
-Mateus
+Matheus
 Eduardo
 Vinicius
 Dioka
 Frank
-
-ESCALAÇÃO
+10/02/2026 19:50 - Vitor Vilela: ESCALAÇÃO
 26/01/2026
 TIME VERMELHO
 Helber
@@ -165,8 +164,7 @@ Vinicius
 Frank
 Fa
 Willian
-
-ESCALAÇÃO
+10/02/2026 19:50 - Vitor Vilela: ESCALAÇÃO
 29/01/2026
 TIME AZUL
 Willian
@@ -199,7 +197,7 @@ Vitinho
 Ramon
 Gera
 Fa
-Luquinhas
+Luquinha
 
 TIME AZUL
 Walisson
@@ -228,7 +226,7 @@ Gera - 1
 Ramon - 2
 
 TIME AZUL
-Eduardo - 1
+Du - 1
 Heberty - 1
 10/02/2026 19:50 - Vitor Vilela: RESULTADO
 19/01/2026
@@ -301,3 +299,37 @@ Dioka - 1
 TIME VERMELHO
 Vinicius - 2 
 Fábio - 1
+14/02/2026 11:23 - Vitor Vilela: ESCALAÇÃO
+12/02/2026
+TIME VERMELHO
+Walisson
+Nunes
+Carlos
+Jaci
+Adrian
+Vitinho
+João Eduardo
+Arthur
+Dioka
+
+TIME AZUL
+Leandro
+Marcus V.
+Zeca
+Heberty
+Fa
+Eduardo
+Vinicius
+Fabio 
+Diogo
+Willian
+14/02/2026 11:23 - Vitor Vilela: RESULTADO
+12/02/2026
+TIME AZUL
+Fabio - 3
+Eduardo - 1
+Vinicius - 1
+
+TIME VERMELHO
+Vitinho - 2
+Arthur - 1

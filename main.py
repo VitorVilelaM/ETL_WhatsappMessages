@@ -1,5 +1,7 @@
 import re
 import sqlite3
+import unicodedata
+
 
 def collect_data(path="./raw/data.txt"):
     blocos = []
@@ -31,6 +33,26 @@ def collect_data(path="./raw/data.txt"):
 
     return blocos
 
+
+def remover_acentos_agudos(texto):
+    if not isinstance(texto, str):
+        return texto
+    
+    decompesed = unicodedata.normalize("NFD", texto)
+
+    filtered = "".join(
+        char for char in decompesed
+        if char != "\u0301"
+    )
+
+    return unicodedata.normalize("NFC", filtered)
+
+def remover_mensagem_editada(texto):
+    if not isinstance(texto, str):
+        return texto
+
+    return texto.replace("<Mensagem editada>", "").strip()
+
 def parse_escalacao(bloco):
     data = None
     time_vermelho = []
@@ -39,6 +61,9 @@ def parse_escalacao(bloco):
 
     for linha in bloco["conteudo"]:
         linha = linha.strip()
+
+        linha = remover_acentos_agudos(linha)
+        linha = remover_mensagem_editada(linha)
 
         if re.match(r"\d{2}/\d{2}/\d{4}", linha):
             data = linha
@@ -73,6 +98,9 @@ def parse_results(bloco):
 
     for linha in bloco["conteudo"]:
         linha = linha.strip()
+
+        linha = remover_acentos_agudos(linha)
+        linha = remover_mensagem_editada(linha)
 
         if re.match(r"\d{2}/\d{2}/\d{4}", linha):
             data = linha
@@ -113,7 +141,6 @@ def parse_results(bloco):
         "total_azul": total_azul,
         "resultado": vencedor
     }
-
 
 def get_or_create_player(cursor, nome):
     cursor.execute(

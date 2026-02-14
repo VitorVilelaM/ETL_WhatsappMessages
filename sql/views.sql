@@ -19,7 +19,8 @@ CREATE VIEW vw_gols_por_jogador AS
 SELECT
     p.player_id,
     p.nome,
-    SUM(pg.gols) AS gols
+    SUM(pg.gols) AS gols,
+    DENSE_RANK() OVER ( ORDER BY sum(pg.gols) DESC) as ranking
 FROM players p
 JOIN player_game pg ON pg.player_id = p.player_id
 GROUP BY p.player_id, p.nome;
@@ -28,7 +29,8 @@ CREATE VIEW vw_vitorias_por_jogador AS
 SELECT
     p.player_id,
     p.nome,
-    COUNT(*) AS vitorias
+    COUNT(*) AS vitorias,
+    DENSE_RANK() OVER (ORDER BY count(*) DESC) as ranking
 FROM player_game pg
 JOIN players p ON p.player_id = pg.player_id
 JOIN games g ON g.game_id = pg.game_id

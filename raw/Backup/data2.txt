@@ -1,0 +1,303 @@
+03/02/2026 20:19 - As mensagens e ligações são protegidas com a criptografia de ponta a ponta. Somente as pessoas que fazem parte da conversa podem ler, ouvir e compartilhar esse conteúdo. Saiba mais
+03/02/2026 20:19 - Você criou este grupo
+03/02/2026 20:19 - Vitor Vilela: ESCALAÇÃO
+05/01/2026
+TIME VERMELHO
+Dena
+Toninho
+Heberty
+Adrian
+Mateus
+Vinicius
+Eduardo
+Frank
+Fa
+
+Time Azul
+Leandro
+Nunes
+Carlos
+Valtair
+Miltinho
+Ramon
+Vitinho
+Fábio
+Gera
+03/02/2026 23:25 - Vitor Vilela: RESULTADO
+05/01/2026
+TIME AZUL
+Nunes - 1
+Ramon  - 1
+Vitinho - 1
+
+TIME VERMELHO
+Eduardo - 1
+CONTRA - 1
+03/02/2026 23:28 - Vitor Vilela: ESCALAÇÃO
+08/01/2026
+TIME VERMELHO
+Toninho
+Carlos
+Fa
+Eduardo
+Dioka
+Vitinho
+Pedro
+Gera
+
+TIME AZUL
+Willian
+Marcus V.
+Murilo
+Mauricio
+Gustavo
+Lucão
+Fabio
+Luquinhas
+Calvino
+Ramon
+03/02/2026 23:30 - Vitor Vilela: RESULTADO
+08/01/2026
+TIME VERMELHO
+Gera - 3
+Eduardo - 2
+CONTRA - 1
+
+TIME AZUL
+Mauricio - 1
+Calvino - 1
+Ramon - 1
+10/02/2026 19:50 - Vitor Vilela: ESCALAÇÃO
+12/01/2026
+TIME AZUL
+Helber
+Nunes
+Carlos
+Fa
+Vitinho
+Miltinho
+Fabio
+Murilo
+Gera
+Ramon
+
+TIME VERMELHO
+Toninho
+Heberty
+Dioka
+Eduardo
+Mateus
+Frank
+Oziel
+Calvino
+Vinicius
+10/02/2026 19:50 - Vitor Vilela: ESCALAÇÃO
+15/01/2026
+TIME VERMELHO
+Leandro
+Johny
+Carlos
+Calvino
+Miltinho
+Vitinho
+Ramon
+Pedro
+Gera
+Oziel
+
+TIME AZUL
+Ivânio
+Toninho
+Branco
+Murilo
+Luquinhas
+Eduardo
+Vinicius
+Dioka
+Marcus V.
+Heberty
+10/02/2026 19:50 - Vitor Vilela: ESCALAÇÃO
+19/01/2026
+TIME AZUL
+Helber
+Nunes
+Carlos
+Calvino
+Miltinho
+Vitinho
+Ramon
+Luquinhas
+Gera
+Fa
+
+TIME VERMELHO
+Leandro
+Toninho
+Heberty
+Murilo
+Mateus
+Eduardo
+Vinicius
+Dioka
+Frank
+
+ESCALAÇÃO
+26/01/2026
+TIME VERMELHO
+Helber
+Nunes
+Zeca
+Calvino
+Miltinho
+Kenedy
+Dioka
+Gera
+Carlos
+Dé
+
+TIME AZUL
+Toninho
+Branco
+Murilo
+Mateus
+Eduardo
+Vinicius
+Frank
+Fa
+Willian
+
+ESCALAÇÃO
+29/01/2026
+TIME AZUL
+Willian
+Miltinho
+Carlos
+Branco
+Hélio
+Vitinho
+Ramon
+Kenedy
+Gera
+
+TIME VERMELHO
+Toninho
+Heberty
+Zeca
+Dioka
+Eduardo
+Vinicius
+Luquinhas
+Fa
+10/02/2026 19:50 - Vitor Vilela: ESCALAÇÃO
+02/02/2026
+TIME VERMELHO
+Helber
+Nunes
+Willian
+Miltinho
+Vitinho
+Ramon
+Gera
+Fa
+Luquinhas
+
+TIME AZUL
+Walisson
+Toninho
+Guilherme
+Mateus
+Eduardo
+Vinicius
+Frank
+Dioka
+10/02/2026 19:50 - Vitor Vilela: RESULTADO
+12/01/2026
+TIME AZUL
+Vitinho - 1
+Murilo - 1
+Miltinho - 1
+
+TIME VERMELHO
+Eduardo - 4
+Mateus - 1
+10/02/2026 19:50 - Vitor Vilela: RESULTADO
+15/01/2026
+TIME VERMELHO
+Carlos - 1
+Gera - 1
+Ramon - 2
+
+TIME AZUL
+Eduardo - 1
+Heberty - 1
+10/02/2026 19:50 - Vitor Vilela: RESULTADO
+19/01/2026
+TIME AZUL
+Gera - 3
+Luquinhas - 1
+Vitinho - 1
+
+TIME VERMELHO
+Eduardo - 1
+Murilo - 1
+Vinicius - 1
+10/02/2026 19:50 - Vitor Vilela: RESULTADO
+29/01/2026
+TIME AZUL
+Gera - 1
+Hélio - 1
+Kenedy - 1
+
+TIME VERMELHO
+Eduardo - 2
+Vinicius - 2
+Luquinhas - 1
+Dioka - 1
+10/02/2026 19:50 - Vitor Vilela: RESULTADO 
+02/02/2026
+TIME VERMELHO
+Gera - 2
+Miltinho - 1
+Ramon  - 1
+Vitinho - 1
+Luquinhas - 1
+
+TIME AZUL
+Eduardo - 1
+Mateus - 1
+Vinicius - 1
+10/02/2026 19:50 - Vitor Vilela: ESCALAÇÃO 
+09/02/2026
+TIME AZUL
+Nunes
+Carlos
+Branco
+Miltinho
+Kenedy
+Vitinho
+Dioka
+Murilo
+Arthur
+
+TIME VERMELHO
+Toninho
+Zeca
+Calvino
+Mateus
+Eduardo
+Fábio
+Frank
+Fa
+Vinicius
+10/02/2026 19:50 - Vitor Vilela: RESULTADO
+09/02/2026
+TIME AZUL
+Vitinho - 2
+Branco - 1
+Arthur - 1
+Murilo - 1
+Dioka - 1
+
+TIME VERMELHO
+Vinicius - 2 
+Fábio - 1
